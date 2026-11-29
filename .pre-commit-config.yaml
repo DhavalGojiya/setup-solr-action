@@ -40,7 +40,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/biomejs/pre-commit
-    rev: v2.6.7
+    rev: v2.6.8
     hooks:
       - id: biome-check
 
